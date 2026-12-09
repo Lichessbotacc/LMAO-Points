@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-08T14:44:01.481657+00:00",
-  "tournaments_processed": 911,
+  "generated_at": "2026-12-09T16:37:09.659553+00:00",
+  "tournaments_processed": 913,
   "teams_count": 290,
-  "players_count": 36794,
-  "errors_count": 4
+  "players_count": 36858,
+  "errors_count": 3
 }
